@@ -1,0 +1,30 @@
+<!-- history.html -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bilibili History</title>
+  <link rel="stylesheet" href="history.css">
+</head>
+<body>
+  <h1>Config</h1>
+  <p>You can input words to filter the favorite folders you want to show: </p>
+  <input type="text" id="filter" value="" placeholder="for example, 'workout'"/>
+  <button id="search">Start Filter</button>
+  <h1>Calendar</h1>
+  <div id="calendar"></div>
+  <h1>Favorite Created</h1>
+  <ul id="favoriteCreatedList"></ul>
+  <h1>Favorite Collected</h1>
+  <ul id="favoriteCollectedList"></ul>
+  <h1>Bilibili History</h1>
+  <ul id="historyList"></ul>
+
+  <script src="fullcalendar.js"></script>
+  <script src="utils.js"></script>
+  <script src="history.js"></script>
+
+</body>
+</html>
